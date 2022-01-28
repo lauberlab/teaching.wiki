@@ -4,11 +4,11 @@ Welcome to the practical exercises accompanying the lecture "Comparative Genomic
 
 ## Required software and computational resources
 
-The minimal resource requirements are:
+The minimal **resource requirements** are:
  * access to PC or remote machine with a UNIX operating system
  * 5 GB free disk space
 
-The following software needs to be installed on your system:
+The following **software** needs to be installed on your system:
  * [MMSeqs2](https://github.com/soedinglab/MMseqs2)
  * [PLASS](https://github.com/soedinglab/plass)
  * [HMMER](http://hmmer.org/)
