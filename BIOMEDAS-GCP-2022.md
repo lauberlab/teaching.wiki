@@ -10,8 +10,13 @@ The minimal resource requirements are:
 
 The following software needs to be installed on your system:
  * [MMSeqs2](https://github.com/soedinglab/MMseqs2)
+ * [PLASS](https://github.com/soedinglab/plass)
+ * [HMMER](http://hmmer.org/)
+ * [Megahit](https://github.com/voutcn/megahit)
+ * [SRA Toolkit](https://github.com/ncbi/sra-tools)
 
-
+You can install these tools using [Conda](https://conda.io/projects/conda/en/latest/user-guide/getting-started.html) as follows:
+`conda install mmseqs2 plass megahit hmmer sra-tools`
 
 ***
 
