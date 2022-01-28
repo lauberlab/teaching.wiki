@@ -40,6 +40,8 @@ You will get a link to the scientific publication at the end of the exercise.
 
 Create a new directory for today's exercise where you save your data and code/notebook.
 
+### Sequencing data
+
 We will first download the raw sequencing data (accession **SRR5945842**) from the [Sequence Read Archive (SRA) repository](https://www.ncbi.nlm.nih.gov/sra) using the SRA Toolkit:
 
     prefetch SRR5945842                  # download data
@@ -48,8 +50,14 @@ We will first download the raw sequencing data (accession **SRR5945842**) from t
 
 This should take about 20 seconds. Afterwards, you should have the files `SRR5945842_1.fastq` and `SRR5945842_2.fastq` containing the forward and reverse reads in your working directory.
 
-### Subsubheading 1
- test
+### Pfam database
+
+We also need the Pfam database of known protein families. Let's download it:
+
+    wget https://ftp.ebi.ac.uk/pub/databases/Pfam/current_release/Pfam-A.hmm.gz  # download
+    gunzip Pfam-A.hmm.gz                                                         # unpack
+
+This should take about 2.5 minutes. The unpacked Pfam database uses about 1.5 GB disk spaces. You can view the database, which comes in a text-based file format, with `more Pfam-A.hmm`. Also, you may want to try counting the included protein families using `grep` on the `NAME` field.
 
 ## End of day 1
 
