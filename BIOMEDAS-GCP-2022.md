@@ -1,8 +1,8 @@
 ## Introduction
 
-Welcome to the practical exercises accompanying the lecture "Comparative Genomics, Phylogenetics and other Sequence-based Analyses". Below ...
+Welcome to the practical exercises accompanying the lecture "**Comparative Genomics, Phylogenetics and other Sequence-based Analyses**". Below ...
 
-To record your and potentially share your analyses, it is recommended to save and run your code in a notebook, for instance using [Jupyter](https://jupyter.org/install). Install instructions can be found on the Jupyter web site. Create a separate notebook for each exercise (day).
+To record and potentially share your analyses, it is recommended to save and run your code in a notebook, for instance using [Jupyter](https://jupyter.org/install). Install instructions can be found on the Jupyter web site. Create a separate notebook for each exercise (day).
  
 
 ## Required software and computational resources
