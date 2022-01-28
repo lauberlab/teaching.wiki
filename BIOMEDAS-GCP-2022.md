@@ -38,8 +38,9 @@ You will get a link to the scientific publication at the end of the exercise.
 
 ## The Data
 
-We will first download the raw sequencing data from the [Sequence Read Archive (SRA) repository](https://www.ncbi.nlm.nih.gov/sra):
+We will first download the raw sequencing data (accession _SRR5945842_) from the [Sequence Read Archive (SRA) repository](https://www.ncbi.nlm.nih.gov/sra) using the SRA Toolkit:
 
+    prefetch SRR5945842
 
 ### Subsubheading 1
  test
