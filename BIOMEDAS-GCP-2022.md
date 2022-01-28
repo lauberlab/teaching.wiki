@@ -1,6 +1,6 @@
 ## Introduction
 
-Welcome to the practical exercises accompanying the lecture "**Comparative Genomics, Phylogenetics and other Sequence-based Analyses**". Below ...
+Welcome to the practical exercises accompanying the lecture "**Comparative Genomics, Phylogenetics and other Sequence-based Analyses**". Below you will find a tutorial with code snippets which you are asked to follow and replicate. At some places you are asked to complete code or answer questions.
 
 To record and potentially share your analyses, it is recommended to save and run your code in a notebook, for instance using [Jupyter](https://jupyter.org/install). Install instructions can be found on the Jupyter web site. Create a separate notebook for each exercise (day).
  
@@ -35,6 +35,8 @@ Today we will work with a (small) sequencing data set of a (real) patient. The 6
 
 You will get a link to the scientific publication at the end of the exercise.
 
+Our **goal** is to identify the putatively causative agent in the sequencing data.
+
 
 ## The Data
 
@@ -58,6 +60,26 @@ We also need the [Pfam](https://pfam.xfam.org/) database of known protein famili
     gunzip Pfam-A.hmm.gz                                                         # unpack
 
 This should take about 2.5 minutes. The unpacked Pfam database uses about 1.5 GB disk spaces. You can view the database, which contains one profile Hidden Markov Model (HMM) per protein family and comes in a text-based file format, with `more Pfam-A.hmm`. Also, you may want to try counting the included protein families using `grep` on the `NAME` field.
+
+## Assemble at the protein level and compare with Pfam families
+
+The standard NGS analysis approach would be to assemble the sequencing reads into contigs, extract open reading frames (ORFs) encoding predicted polypeptides, and run a homology search of these polypeptides against a protein reference database. We take a shortcut, and use [PLASS](https://pubmed.ncbi.nlm.nih.gov/31235882/) to assemble directly at the protein level. **Complete the following PLASS command**:
+
+    plass assemble ... ... ... tmp_plass --threads 4
+
+You can run to following to get a detailed help of how to use the program:
+
+    plass -h
+    plass assemble -h
+
+After you have successfully executed PLASS, take a look at the resulting contig file in [FASTA format](https://en.wikipedia.org/wiki/FASTA_format). **How many contigs does it contain?** Note that PLASS produces many very similar protein sequences as it tries to uncover much of the variation in the data.
+
+## Cluster protein sequences
+
+In order to reduce redundancy in the assembled set of protein sequences, we can cluster the sequences and keep only one representative sequence per cluster. To do so, we can use MMSeqs2:
+
+
+
 
 ## End of day 1
 
