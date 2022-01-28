@@ -1,1 +1,1 @@
-Welcome to the teaching wiki!
+# Exercise 1 - Comparative
