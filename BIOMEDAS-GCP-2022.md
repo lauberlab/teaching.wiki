@@ -38,9 +38,13 @@ You will get a link to the scientific publication at the end of the exercise.
 
 ## The Data
 
+Create a new directory for today's exercise where you save your data and code/notebook.
+
 We will first download the raw sequencing data (accession _SRR5945842_) from the [Sequence Read Archive (SRA) repository](https://www.ncbi.nlm.nih.gov/sra) using the SRA Toolkit:
 
-    prefetch SRR5945842
+    prefetch SRR5945842                  # download data
+    fastq-dump --split-files SRR5945842  # unpack data
+    rm ~/ncbi/public/sra/SRR5945842.sra  # delete packed data
 
 ### Subsubheading 1
  test
