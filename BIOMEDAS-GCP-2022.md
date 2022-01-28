@@ -3,7 +3,7 @@ Welcome to the practical exercises accompanying the lecture "Comparative Genomic
 
 ***
 
-# **DAY 1**
+# **DAY 1 - Data, Homology search and Clustering**
 
 text
 
@@ -13,5 +13,15 @@ text
 
 ### Subsubheading 1
  test
+
+## End of day 1
+
+You ... Tomorrow ...
+
+***
+
+
+# **DAY 2 - ...**
+
 
 ***
