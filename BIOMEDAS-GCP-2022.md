@@ -17,7 +17,7 @@ The following software needs to be installed on your system:
 
 You can install these tools using [Conda](https://conda.io/projects/conda/en/latest/user-guide/getting-started.html) as follows:
 
-  conda install mmseqs2 plass megahit hmmer sra-tools
+     conda install mmseqs2 plass megahit hmmer sra-tools
 
 
 ***
