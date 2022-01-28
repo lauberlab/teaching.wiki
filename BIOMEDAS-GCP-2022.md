@@ -31,7 +31,7 @@ Or you create a specific environment for this exercise and activate it:
 
 # **DAY 1 - Data, Homology search and Clustering**
 
-Today we will work with a (small) sequencing data set of a (real) patient. the 61-year-old man was admitted with bilateral headache, gait instability, lethargy, and confusion in December 2016. Because of multiple tick bites in the preceding 2 weeks, he was prescribed the antibiotic doxycycline. Over the next 48 hours, he developed worsening confusion, weakness, and ataxia, and he returned to the hospital. He lived in a heavily wooded area in New Hampshire, had frequent tick exposures, and worked as a construction contractor in basements with uncertain rodent and bat exposures. His symptoms were diagnosed as Encephalitis with unknown causative agent.
+Today we will work with a (small) sequencing data set of a (real) patient. The 61-year-old man was admitted with bilateral headache, gait instability, lethargy, and confusion in December 2016. Because of multiple tick bites in the preceding 2 weeks, he was prescribed the antibiotic doxycycline. Over the next 48 hours, he developed worsening confusion, weakness, and ataxia, and he returned to the hospital. He lived in a heavily wooded area in New Hampshire, had frequent tick exposures, and worked as a construction contractor in basements with uncertain rodent and bat exposures. His symptoms were diagnosed as Encephalitis with unknown causative agent.
 
 You will get a link to the scientific publication at the end of the exercise.
 
@@ -57,7 +57,7 @@ We also need the [Pfam](https://pfam.xfam.org/) database of known protein famili
     wget https://ftp.ebi.ac.uk/pub/databases/Pfam/current_release/Pfam-A.hmm.gz  # download
     gunzip Pfam-A.hmm.gz                                                         # unpack
 
-This should take about 2.5 minutes. The unpacked Pfam database uses about 1.5 GB disk spaces. You can view the database, which comes in a text-based file format, with `more Pfam-A.hmm`. Also, you may want to try counting the included protein families using `grep` on the `NAME` field.
+This should take about 2.5 minutes. The unpacked Pfam database uses about 1.5 GB disk spaces. You can view the database, which contains one profile Hidden Markov Model (HMM) per protein family and comes in a text-based file format, with `more Pfam-A.hmm`. Also, you may want to try counting the included protein families using `grep` on the `NAME` field.
 
 ## End of day 1
 
