@@ -67,7 +67,7 @@ The standard NGS analysis approach would be to assemble the sequencing reads int
 
     plass assemble ... ... ... tmp_plass --threads 4
 
-You can run to following to get a detailed help of how to use the program:
+You can run the following commands to get a detailed help of how to use the program:
 
     plass -h
     plass assemble -h
