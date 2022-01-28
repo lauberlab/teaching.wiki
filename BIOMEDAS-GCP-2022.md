@@ -52,7 +52,7 @@ This should take about 20 seconds. Afterwards, you should have the files `SRR594
 
 ### Pfam database
 
-We also need the Pfam database of known protein families. Let's download it:
+We also need the [Pfam](https://pfam.xfam.org/) database of known protein families. Let's download it:
 
     wget https://ftp.ebi.ac.uk/pub/databases/Pfam/current_release/Pfam-A.hmm.gz  # download
     gunzip Pfam-A.hmm.gz                                                         # unpack
