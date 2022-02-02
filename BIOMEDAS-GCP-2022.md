@@ -117,7 +117,7 @@ Now we will analyze how the `--min-seq-id` impacts the clustering results. Do th
 We will now return to the default clustering, corresponding to `-c=0.8` and `--min-seq-id=0.0`. We will compare all cluster representatives against the **Pfam** database using **HMMER**. Run the following command (adjust filenames if necessary):
 
     hmmsearch -o          SRR5945842_plass_clustered_rep_seq_vs_Pfam.out \
-	      --domtblout SRR5945842_plass_clustered_rep_seq_vs_Pfam.tsv \
+	          --domtblout SRR5945842_plass_clustered_rep_seq_vs_Pfam.tsv \
 	      -E 0.001 \
 	      Pfam-A.hmm  SRR5945842_plass_clustered_rep_seq.fasta
 
