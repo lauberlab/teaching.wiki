@@ -164,9 +164,9 @@ Now we run a simple nucleotide Blast of our assembled contig sequences against t
     blastn -help
 
     makeblastdb ... ...
-    blastn ... ... --num_threads 4 -evalue 1e-5 > megahit_final.contigs-vs-flaviRefSeq.txt
+    blastn ... ... -num_threads 4 -evalue 1e-5 > megahit_final.contigs-vs-flaviRefSeq.txt
 
-We restrict the results to hits with an E-value of 1e-5 or better via the `-evalue` parameter. You can repeat the blastn command call with additionally specifying `-outfmt 6` to save the results in a tabular format. You can then use the accession number of a reference sequence in the hit table (2nd column) to find more information about that reference virus at the [NCBI's GenBank website](https://www.ncbi.nlm.nih.gov/genbank/). 
+We restrict the results to hits with an E-value of 1e-5 or better via the `-evalue` parameter. You can repeat the `blastn` command call with additionally specifying `-outfmt 6` to save the results in a tabular format. You can then use the accession number of a reference sequence in the hit table (2nd column) to find more information about that reference virus at [NCBI's GenBank website](https://www.ncbi.nlm.nih.gov/genbank/). 
 
 Finally, you should be able to answer the following questions? 
  * **Which reference virus is most closely related to the assembled viral genome?**
