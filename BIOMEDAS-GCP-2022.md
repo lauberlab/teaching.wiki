@@ -109,7 +109,18 @@ We will now analyze how the choice of clustering criteria / parameter values cha
 
 ### Evaluating the impact of the choice of the minimal sequence identity on the clustering results
 
-Now we will analyze how the `--min-seq-id` impacts the clustering results. Do the same as above for `--min-seq-id` values from 0.0 (default value) to 1.0; increment by 0.1.
+Now we will analyze how the `--min-seq-id` impacts the clustering results. Do the same as above, but this time for `--min-seq-id` values from 0.0 (default value) to 1.0 with an increment of 0.1.
+
+
+## Comparing assembled protein sequences against reference protein families
+
+We will now return to the default clustering, corresponding to `-c=0.8` and `--min-seq-id=0.0`. We will compare all cluster representatives against the **Pfam** database using **HMMER**. Run the following command (adjust filenames if necessary):
+
+    hmmsearch -o          SRR5945842_plass_clustered_rep_seq_vs_Pfam.out \
+	      --domtblout SRR5945842_plass_clustered_rep_seq_vs_Pfam.tsv \
+	      -E 0.001 \
+	      Pfam-A.hmm  SRR5945842_plass_clustered_rep_seq.fasta
+
 
 ## End of day 1
 
