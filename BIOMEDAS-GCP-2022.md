@@ -121,11 +121,12 @@ We will now return to the default clustering, corresponding to `-c=0.8` and `--m
 	          -E 0.001 \
 	          Pfam-A.hmm  SRR5945842_plass_clustered_rep_seq.fasta
 
-We specify the name of the standard human-readable output file with the `-o` parameters. In addition, we save the results in an easy-to-parse table format via the `--domtblout` parameter. We restrict the results with `-E 0.001` to the hits satisfying this E-value threshold. The last line in the command specifies the two major input parameter - the Pfam HMM profile database (which we downloaded above) and the cluster representative sequences in Fasta format. The HMMER search should take about 1 minutes of runtime.
+We specify the name of the standard human-readable output file with the `-o` parameter. In addition, we save the results in an easy-to-parse table format via the `--domtblout` parameter. We restrict the results with `-E 0.001` to the hits satisfying this E-value threshold. The last line in the command specifies the two major input parameters - the Pfam HMM profile database (which we downloaded above) and the cluster representative sequences in Fasta format. The HMMER search should take about 1 minute of runtime.
 
 Now let's sort the result table by ascending E-value:
 
-    (head -n 3 SRR5945842_plass_clustered_rep_seq_vs_Pfam.tsv && tail -n +4 SRR5945842_plass_clustered_rep_seq_vs_Pfam.tsv | sort -n -r -k8) \
+    (head -n 3 SRR5945842_plass_clustered_rep_seq_vs_Pfam.tsv && \
+    tail -n +4 SRR5945842_plass_clustered_rep_seq_vs_Pfam.tsv | sort -n -r -k8) \
     > SRR5945842_plass_clustered_rep_seq_vs_Pfam_sorted.tsv
 
 
