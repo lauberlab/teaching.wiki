@@ -76,9 +76,10 @@ After you have successfully executed PLASS, take a look at the resulting contig 
 
 ## Cluster protein sequences
 
-In order to reduce redundancy in the assembled set of protein sequences, we can cluster the sequences and keep only one representative sequence per cluster. To do so, we can use MMSeqs2:
+In order to reduce redundancy in the assembled set of protein sequences, we can cluster the sequences and keep only one representative sequence per cluster. To do so, we can use MMSeqs2. **Take a look at the help of MMSeqs2 and complete the following MMSeqs2 clustering command**:
 
-
+    mmseqs easy-cluster -h
+    mmseqs easy-cluster ... ... tmp_mmseqs2 --threads 4
 
 
 ## End of day 1
