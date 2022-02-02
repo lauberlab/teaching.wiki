@@ -81,6 +81,14 @@ In order to reduce redundancy in the assembled set of protein sequences, we can 
     mmseqs easy-cluster -h
     mmseqs easy-cluster ... ... tmp_mmseqs2 --threads 4
 
+After executing MMseqs2 successfully, it will produce the following output files:
+
+ * <result_name>_rep_seq.fasta: sequence file with one representative per cluster
+ * <result_name>_all_seq.fasta: Fasta-like file with sequences group by cluster
+ * <result_name>_cluster.tsv: adjacency list representing the clustering
+
+**Determine the number of clusters by counting the sequences in the representative file**.
+
 
 ## End of day 1
 
