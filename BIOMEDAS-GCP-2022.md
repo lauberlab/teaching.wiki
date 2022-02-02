@@ -118,8 +118,8 @@ We will now return to the default clustering, corresponding to `-c=0.8` and `--m
 
     hmmsearch -o          SRR5945842_plass_clustered_rep_seq_vs_Pfam.out \
 	          --domtblout SRR5945842_plass_clustered_rep_seq_vs_Pfam.tsv \
-	      -E 0.001 \
-	      Pfam-A.hmm  SRR5945842_plass_clustered_rep_seq.fasta
+	          -E 0.001 \
+	          Pfam-A.hmm  SRR5945842_plass_clustered_rep_seq.fasta
 
 
 ## End of day 1
