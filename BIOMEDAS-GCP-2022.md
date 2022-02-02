@@ -129,7 +129,7 @@ Now let's sort the result table by ascending E-value:
     tail -n +4 SRR5945842_plass_clustered_rep_seq_vs_Pfam.tsv | sort -n -r -k8) \
     > SRR5945842_plass_clustered_rep_seq_vs_Pfam_sorted.tsv
 
-
+Take a look at the sorted HMMER result table. Find the Pfam accession numbers (5th table column) of the top 5 hits, go to the [Pfam home page](https://pfam.xfam.org/) and paste each accession into the search field to obtain further information about the the protein families that you found in the data. Did you identify any pathogen?
 
 
 ## End of day 1
