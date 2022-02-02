@@ -87,12 +87,31 @@ After executing MMseqs2 successfully, it will produce the following output files
  * <result_name>_all_seq.fasta: Fasta-like file with sequences group by cluster
  * <result_name>_cluster.tsv: adjacency list representing the clustering
 
-**Determine the number of clusters by counting the sequences in the representative file**.
+### Analyzing the clustering results
+
+Now do the following:
+
+ * determine the number of clusters by counting the sequences in the representative file
+ * determine the number of sequences for each cluster using the adjacency list file
+
+You could do this by executing system commands from within Python / your Jupyter notebook. Alternatively, you could go to the console and inspect the files from there.
+
+### Evaluating the impact of the choice of the coverage parameter on the clustering results
+
+We will now analyze how the choice of clustering criteria / parameter values change the clustering results. We will start with the coverage parameter `-c`, e.g. the fraction of aligned (covered) residues. 
+
+ * Repeat your MMSeqs2 clustering analysis with varying coverage values from 0.8 (default value) down to 0.2.
+ * Count for each coverage value the number of clusters and the number of sequences for each cluster (you may want to write a small script in Python [or your preferred programming language] to do this)
+ * Calculate the coefficient of variation of the number of sequences per cluster to assess evenness of the whole clustering. (you may use the `variation` function from the `scipy.stats` Python package)
+ * Visualize / plot the relation of the coverage value and the number clusters
+ * Visualize / plot the relation of the coverage value and the coefficient of variation
+
+
 
 
 ## End of day 1
 
-You ... Tomorrow ...
+Today, we have seen how to assemble nucleotide and protein sequences using raw sequencing data and how to efficiently cluster sequences. Tomorrow we will learn how to compute multiple sequence alignments and phylogenetic trees.
 
 ***
 
