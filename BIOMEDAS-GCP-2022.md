@@ -103,11 +103,13 @@ We will now analyze how the choice of clustering criteria / parameter values cha
  * Repeat your MMSeqs2 clustering analysis with varying coverage values from 0.8 (default value) down to 0.2.
  * Count for each coverage value the number of clusters and the number of sequences for each cluster (you may want to write a small script in Python [or your preferred programming language] to do this)
  * Calculate the coefficient of variation of the number of sequences per cluster to assess evenness of the whole clustering. (you may use the `variation` function from the `scipy.stats` Python package)
- * Visualize / plot the relation of the coverage value and the number clusters
+ * Visualize / plot the relation of the coverage value and the number of clusters
  * Visualize / plot the relation of the coverage value and the coefficient of variation
+ * Interpret the plots
 
+### Evaluating the impact of the choice of the minimal sequence identity on the clustering results
 
-
+Now we will analyze how the `--min-seq-id` impacts the clustering results. Do the same as above for `--min-seq-id` values from 0.0 (default value) to 1.0; increment by 0.1.
 
 ## End of day 1
 
