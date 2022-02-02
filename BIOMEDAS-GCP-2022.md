@@ -27,6 +27,12 @@ Or you create a specific environment for this exercise and activate it:
     conda create -n biomedas-exercise -c mmseqs2 plass megahit hmmer sra-tools
     conda activate biomedas-exercise
 
+In addition, you need to install the following tool manually:
+ * [NCBI's E-Utilities](https://www.ncbi.nlm.nih.gov/books/NBK179288/)
+
+Instructions how to successfully complete the installation can be found on the web site that is reachable via the link about.
+
+
 ***
 
 # **DAY 1 - Data, Homology search and Clustering**
@@ -143,7 +149,7 @@ This should take about 1 minute of runtime. The major result file with the conti
 
 ## Compare pathogen genome to known references at the nucleotide level
 
-By now you should know that we identified a a genome of an RNA virus from the *Flaviviridae* family in the data. Let's download all known flavivirus reference genome sequences from the RefSeq database. We will use NCBI's E-Utils for that:
+By now you should know that we have identified a genome of an RNA virus from the *Flaviviridae* family in the data. Let's download all known flavivirus reference genome sequences from the RefSeq database. We will use NCBI's E-Utilities for that:
 
     taxid="11050" # taxonomy identifier of the flavivirus family
     esearch -db nucleotide -query "txid${taxid}[Organism:exp]" \
@@ -152,7 +158,7 @@ By now you should know that we identified a a genome of an RNA virus from the *F
 
 This should take less than 20 seconds.
 
-Now we run a simple nucleotide Blast of our assembled contig sequences against the flavivirus reference sequences. We first to bring the reference database into a Blast-compatible format before we run the sequence homology search. **Complete the following two commands.** It might help to look at the help of the two programs first.
+Now we run a simple nucleotide Blast of our assembled contig sequences against the flavivirus reference sequences. We first need to bring the reference database into a Blast-compatible format before we run the sequence homology search. **Complete the following two commands.** It might help to look at the help of the two programs first.
 
     makeblastdb -help
     blastn -help
@@ -160,7 +166,12 @@ Now we run a simple nucleotide Blast of our assembled contig sequences against t
     makeblastdb ... ...
     blastn ... ... --num_threads 4 -evalue 1e-5 > megahit_final.contigs-vs-flaviRefSeq.txt
 
-We restrict the results to hits with an E-value of 1e-5 or better via the `-evalue` parameter. Which reference virus is most closely related to the assembled viral genome. What sequence identity (percent of identical residues) do the two sequence share?
+We restrict the results to hits with an E-value of 1e-5 or better via the `-evalue` parameter. You can repeat the blastn command call with additionally specifying `-outfmt 6` to save the results in a tabular format. You can then use the accession number of a reference sequence in the hit table (2nd column) to find more information about that reference virus at the [NCBI's GenBank website](https://www.ncbi.nlm.nih.gov/genbank/). 
+
+Finally, you should be able to answer the following questions? 
+ * **Which reference virus is most closely related to the assembled viral genome?**
+ * **What sequence identity (percent of identical residues) do the two sequences share?**
+
 
 
 ## End of day 1
