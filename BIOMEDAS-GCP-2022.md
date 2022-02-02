@@ -132,6 +132,37 @@ Now let's sort the result table by ascending E-value:
 Take a look at the sorted HMMER result table. Find the Pfam accession numbers (5th table column) of the top 5 hits, go to the [Pfam home page](https://pfam.xfam.org/) and paste each accession into the search field to obtain further information about the the protein families that you found in the data. Did you identify any pathogen?
 
 
+## Assemble at the nucleotide level
+
+In order to obtain the actual genome sequence of the pathogen, we now assemble the data into nucleotide contigs using Megahit:
+
+    megahit -1 SRR5945842_1.fastq -2 SRR5945842_2.fastq -o megahit
+
+This should take about 1 minute of runtime. The major result file with the contig sequences is `megahit/final.contigs.fa`. **How many contigs does this Fasta file contain?**
+
+
+## Compare pathogen genome to known references at the nucleotide level
+
+By now you should know that we identified a a genome of an RNA virus from the *Flaviviridae* family in the data. Let's download all known flavivirus reference genome sequences from the RefSeq database. We will use NCBI's E-Utils for that:
+
+    taxid="11050" # taxonomy identifier of the flavivirus family
+    esearch -db nucleotide -query "txid${taxid}[Organism:exp]" \
+    | efilter -source refseq \
+    | efetch -format fasta > flaviviridae_nt.fasta
+
+This should take less than 20 seconds.
+
+Now we run a simple nucleotide Blast of our assembled contig sequences against the flavivirus reference sequences. We first to bring the reference database into a Blast-compatible format before we run the sequence homology search. **Complete the following two commands.** It might help to look at the help of the two programs first.
+
+    makeblastdb -help
+    blastn -help
+
+    makeblastdb ... ...
+    blastn ... ... --num_threads 4 -evalue 1e-5 > megahit_final.contigs-vs-flaviRefSeq.txt
+
+We restrict the results to hits with an E-value of 1e-5 or better via the `-evalue` parameter. Which reference virus is most closely related to the assembled viral genome. What sequence identity (percent of identical residues) do the two sequence share?
+
+
 ## End of day 1
 
 Today, we have seen how to assemble nucleotide and protein sequences using raw sequencing data and how to efficiently cluster sequences. Tomorrow we will learn how to compute multiple sequence alignments and phylogenetic trees.
