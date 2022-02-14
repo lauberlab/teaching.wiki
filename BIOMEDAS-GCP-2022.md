@@ -191,11 +191,11 @@ Today, we will learn how to compute and analyze multiple sequence alignments. We
 
 You need to have or install the following software on your UNIX machine:
 
- * [MMSeqs2](https://github.com/soedinglab/MMseqs2)
- * [HMMER](http://hmmer.org/)
+ * [MMSeqs2](https://github.com/soedinglab/MMseqs2) (already installed during last week's exercise)
+ * [HMMER](http://hmmer.org/) (already installed during last week's exercise)
  * [SeaView](http://doua.prabi.fr/software/seaview) alignment editor
 
-Note that the **SeaView** package already included executables of programs for sequence alignment and phylogeny reconstruction. We will use them later today.
+Note that the **SeaView** package already included executables of programs for sequence alignment and phylogeny reconstruction. We will use them later today. To make all executables accessible under your UNIX system, either copy them to working directory of today's exercise (not recommended) or add them to your `PATH` environmental variable (recommended).
 
 ## Sequence alignment
 
