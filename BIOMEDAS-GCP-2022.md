@@ -203,14 +203,22 @@ Let's recapitulate that we assembled a protein sequence of the flavivirus that w
 
 Let's extract this sequence from the multi-Fasta file and save it into a separate file:
 
-   grep -A 1 '>2049' ../Day1/SRR5945842_plass_clustered_rep_seq.fasta > 2049.fasta
+    grep -A 1 '>2049' ../Day1/SRR5945842_plass_clustered_rep_seq.fasta > 2049.fasta
 
 We also extract the Flavi_DEAD HMM profile and save it into a separate file. Complete the following code (use the help of the `hmmfetch` tool to learn about its parameters):
 
-    hmmfetch -
+    hmmfetch -h
     hmmfetch ... ... > Flavi_DEAD.hmm
 
+In addition to the Flavi_DEAD HMM profile, we also need the original alignment that was used to compute the profile. Do the following: 
 
+ * Go to the [Pfam website](https://pfam.xfam.org/) and enter the accession number into the search field.
+ * Click on **Alignments** on the left side
+ * Choose the **Seed** alignment version
+ * Choose *FASTA* as format
+ * Chose *Dashes* as gap symbols
+ * Click on *Generate* to download the alignment
+ * rename the alignment file to `Flavi_DEAD.fasta` and save it into your working directory of today's exercise
 
 
 ***
