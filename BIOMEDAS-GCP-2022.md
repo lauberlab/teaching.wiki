@@ -178,6 +178,8 @@ Finally, you should be able to answer the following questions?
 
 Today, we have seen how to assemble nucleotide and protein sequences using raw sequencing data and how to efficiently cluster sequences. Next week we will learn how to compute multiple sequence alignments and phylogenetic trees.
 
+You can find the original publication (here)[https://pubmed.ncbi.nlm.nih.gov/29020227].
+
 ***
 
 
