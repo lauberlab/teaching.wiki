@@ -195,7 +195,7 @@ You need to have or install the following software on your UNIX machine:
  * [HMMER](http://hmmer.org/) (already installed during last week's exercise)
  * [SeaView](http://doua.prabi.fr/software/seaview) alignment editor
 
-Note that the **SeaView** package already included executables of programs for sequence alignment and phylogeny reconstruction. We will use them later today. To make all executables accessible under your UNIX system, either copy them to working directory of today's exercise (not recommended) or add them to your `PATH` environmental variable (recommended).
+Note that the **SeaView** package already included executables of programs for sequence alignment and phylogeny reconstruction. We will use them later today. To make all executables accessible under your UNIX system, either copy them to the working directory of today's exercise (not recommended) or add them to your `PATH` environmental variable (recommended).
 
 ## Sequence alignment
 
@@ -230,6 +230,27 @@ Let's now have a look at our newly generate sequence alignment. Open the **SeaVi
 
     seaview Flavi_DEAD_2049.fasta &
 
+Inspect how our assembled flavivirus sequence `2049` aligns to the other sequences. **What do you notice?**
+
+Let's now re-align all sequences. You can do this as follows:
+
+ * Select all sequences by clicking on their names.
+ * Go to **Align** and choose **Align all**
+ * Then go to **File** and choose **Save** to save the adjusted alignment.
+
+## Phylogenetic tree reconstruction
+
+We need to further clean the alignment before running the phylogenetic analysis. In particular, we need to take care of poorly conserved sites (alignment columns) as well as of long stretches of insertions/deletions.
+
+Let's extract conserved and informative alignment blocks using the Gblocks tool as follows:
+
+ * Go to **Sites** and choose **Create set**.
+ * Then click on **Gblocks** and select the first 3 (self-explanatory) options in the pop-up window.
+ * Click **OK** and inspect the results.
+ * Then save the alignment blocks as a new, concatenated alignment by going to **File** and choosing **Save selection**.
+ * Name the new alignment file `Flavi_DEAD_2049_Gblocks.fasta`.
+
+Now open a second SeaView Window and load the Gblocks alignment (don't close the first SeaView window). Compare the two alignments by eye.
 
 
 ***
