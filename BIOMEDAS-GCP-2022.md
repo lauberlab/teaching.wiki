@@ -183,7 +183,22 @@ You can find the original publication [here](https://pubmed.ncbi.nlm.nih.gov/290
 ***
 
 
-# **DAY 2 - ...**
+# **DAY 2 - Alignment and Phylogeny**
+
+Today, we will learn how to compute and analyze multiple sequence alignments. We will also perform a (small-scale) phylogenetic analysis.
+
+## Required software 
+
+You need to install the following software on your UNIX machine:
+
+ * [SeaView](http://doua.prabi.fr/software/seaview) alignment editor
+
+Note that the **SeaView** package already included executables of programs for sequence alignment and phylogeny reconstruction.
+
+***
 
 
 ***
+
+
+# **DAY 3 - ...**
