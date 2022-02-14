@@ -195,7 +195,7 @@ You need to have or install the following software on your UNIX machine:
  * [HMMER](http://hmmer.org/)
  * [SeaView](http://doua.prabi.fr/software/seaview) alignment editor
 
-Note that the **SeaView** package already included executables of programs for sequence alignment and phylogeny reconstruction.
+Note that the **SeaView** package already included executables of programs for sequence alignment and phylogeny reconstruction. We will use them later today.
 
 ## Sequence alignment
 
@@ -212,13 +212,24 @@ We also extract the Flavi_DEAD HMM profile and save it into a separate file. Com
 
 In addition to the Flavi_DEAD HMM profile, we also need the original alignment that was used to compute the profile. Do the following: 
 
- * Go to the [Pfam website](https://pfam.xfam.org/) and enter the accession number into the search field.
+ * Go to the [Pfam website](https://pfam.xfam.org/) and enter the profile HMM's accession number into the search field.
  * Click on **Alignments** on the left side
  * Choose the **Seed** alignment version
- * Choose *FASTA* as format
- * Chose *Dashes* as gap symbols
- * Click on *Generate* to download the alignment
+ * Choose **FASTA** as format
+ * Chose **Dashes** as gap symbols
+ * Click on **Generate** to download the alignment
  * rename the alignment file to `Flavi_DEAD.fasta` and save it into your working directory of today's exercise
+
+We can now use the Flavi_DEAD profile to add the protein sequence of your flavivirus to the Flavi_DEAD alignment:
+
+    hmmalign --mapali Flavi_DEAD.fasta --outformat A2M Flavi_DEAD.hmm 2049.fasta > Flavi_DEAD_2049.fasta
+
+With `--mapali` we tell **hmmalign** to include the original alignment into the result. With `--outformat` we save the sequence alignment in a FASTA-compatible format.
+
+Let's now have a look at our newly generate sequence alignment. Open the **SeaView** alignment viewer and load the alignment. One way to do this under UNIX:
+
+    seaview Flavi_DEAD_2049.fasta &
+
 
 
 ***
