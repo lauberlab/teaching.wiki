@@ -185,15 +185,33 @@ You can find the original publication [here](https://pubmed.ncbi.nlm.nih.gov/290
 
 # **DAY 2 - Alignment and Phylogeny**
 
-Today, we will learn how to compute and analyze multiple sequence alignments. We will also perform a (small-scale) phylogenetic analysis.
+Today, we will learn how to compute and analyze multiple sequence alignments. We will also perform a (small-scale) phylogenetic analysis. We will build on and use some of the results from previous week's exercise.
 
 ## Required software 
 
-You need to install the following software on your UNIX machine:
+You need to have or install the following software on your UNIX machine:
 
+ * [MMSeqs2](https://github.com/soedinglab/MMseqs2)
+ * [HMMER](http://hmmer.org/)
  * [SeaView](http://doua.prabi.fr/software/seaview) alignment editor
 
 Note that the **SeaView** package already included executables of programs for sequence alignment and phylogeny reconstruction.
+
+## Sequence alignment
+
+Let's recapitulate that we assembled a protein sequence of the flavivirus that was present in the patient's brain sample using **PLASS**. Have another look at the result file of the HMMER search against the **Pfam** reference database, named `SRR5945842_plass_clustered_rep_seq_vs_Pfam_sorted.tsv`. The name of the top hit should start with `2049` and was against Pfam entry `Flavi_DEAD` with accession `PF07652`.
+
+Let's extract this sequence from the multi-Fasta file and save it into a separate file:
+
+   grep -A 1 '>2049' ../Day1/SRR5945842_plass_clustered_rep_seq.fasta > 2049.fasta
+
+We also extract the Flavi_DEAD HMM profile and save it into a separate file. Complete the following code (use the help of the `hmmfetch` tool to learn about its parameters):
+
+    hmmfetch -
+    hmmfetch ... ... > Flavi_DEAD.hmm
+
+
+
 
 ***
 
