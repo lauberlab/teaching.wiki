@@ -278,12 +278,17 @@ Now we repeat the phylogenetic analysis, this time using a maximum likelihood fr
 
 Execution of the command should take a few seconds. Once the calculations are completed, inspect the results in `Flavi_DEAD_2049_Gblocks.fasta.out`. **Which model fits best to the alignment?** 
 
-Will will now use this model in **PhyML** to reconstruct a phylogenetic tree for our flavivirus alignment. Have a look at the help pf PhyML and complete the program call:
+Will will now use this model in **PhyML** to reconstruct a phylogenetic tree for our flavivirus alignment. Have a look at the help of PhyML and complete the program call:
 
     phyml -h
-    phyml 
+    phyml -i Flavi_DEAD_2049_Gblocks.phy -d ... -m ... -f m -a e -c ... -o tlr -b 100
 
 Note that we specify a **bootstrap analysis with 100 replicates** via `-b 100`. The calculation may take a few minutes to complete. The reconstructed maximum likelihood phylogeny can then be found in the file `Flavi_DEAD_2049_Gblocks.phy_phyml_tree.txt` which stores the tree in [Newick format](https://en.wikipedia.org/wiki/Newick_format).
+
+Now view the tree using the Figtree tool:
+
+    figtree Flavi_DEAD_2049_Gblocks.phy_phyml_tree.txt &
+
 
 ***
 
