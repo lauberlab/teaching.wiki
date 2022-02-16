@@ -197,6 +197,20 @@ You need to have or install the following software on your UNIX machine:
 
 Note that the **SeaView** package already included executables of programs for sequence alignment and phylogeny reconstruction. We will use them later today. To make all executables accessible under your UNIX system, either copy them to the working directory of today's exercise (not recommended) or add them to your `PATH` environmental variable (recommended).
 
+ * [Modeltest-NG](https://github.com/ddarriba/modeltest)
+
+In order install Modeltest-NG, go to [here](https://github.com/ddarriba/modeltest/releases) and download the precompiled binary (executable program) for your operation system (Linux or OS). Then run the following commands under Linux (adjust filename under Mac):
+
+    mv ~/Downloads/modeltest-ng-0.1.7-static.tar.gz . # move to current working directory
+    tar -zxvf modeltest-ng-0.1.7-static.tar.gz        # unpack
+    rm modeltest-ng-0.1.7-static.tar.gz
+    mv modeltest-ng-static modeltest-ng
+
+Now you can learn how to run the program using:
+
+    ./modeltest-ng --help
+
+
 ## Sequence alignment
 
 Let's recapitulate that we assembled a protein sequence of the flavivirus that was present in the patient's brain sample using **PLASS**. Have another look at the result file of the HMMER search against the **Pfam** reference database, named `SRR5945842_plass_clustered_rep_seq_vs_Pfam_sorted.tsv`. The top hit was against Pfam entry `Flavi_DEAD` with accession `PF07652`. The name of the top hit starts with `2049` in my analysis but it may be different in your analysis (in which case you need to change the sequence name accordingly in the following commands). 
