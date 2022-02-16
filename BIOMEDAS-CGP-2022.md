@@ -199,7 +199,7 @@ Note that the **SeaView** package already included executables of programs for s
 
 ## Sequence alignment
 
-Let's recapitulate that we assembled a protein sequence of the flavivirus that was present in the patient's brain sample using **PLASS**. Have another look at the result file of the HMMER search against the **Pfam** reference database, named `SRR5945842_plass_clustered_rep_seq_vs_Pfam_sorted.tsv`. The name of the top hit should start with `2049` and was against Pfam entry `Flavi_DEAD` with accession `PF07652`.
+Let's recapitulate that we assembled a protein sequence of the flavivirus that was present in the patient's brain sample using **PLASS**. Have another look at the result file of the HMMER search against the **Pfam** reference database, named `SRR5945842_plass_clustered_rep_seq_vs_Pfam_sorted.tsv`. The top hit was against Pfam entry `Flavi_DEAD` with accession `PF07652`. The name of the top hit starts with `2049` in my analysis but it may be different in your analysis (in which case you need to change the sequence name accordingly in the following commands). 
 
 Let's extract this sequence from the multi-Fasta file and save it into a separate file:
 
