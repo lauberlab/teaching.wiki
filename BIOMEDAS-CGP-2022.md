@@ -283,7 +283,7 @@ Will will now use this model in **PhyML** to reconstruct a phylogenetic tree for
     phyml -h
     phyml 
 
-Note that we specify a **bootstrap analysis with 100 replicates** via `-b 100`. The calculation may take a few minutes to complete. The reconstructed maximum likelihood phylogeny can then be found in the file `` which stores the tree in [Newick format](https://en.wikipedia.org/wiki/Newick_format).
+Note that we specify a **bootstrap analysis with 100 replicates** via `-b 100`. The calculation may take a few minutes to complete. The reconstructed maximum likelihood phylogeny can then be found in the file `Flavi_DEAD_2049_Gblocks.phy_phyml_tree.txt` which stores the tree in [Newick format](https://en.wikipedia.org/wiki/Newick_format).
 
 ***
 
