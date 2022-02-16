@@ -208,7 +208,7 @@ In order install Modeltest-NG, go [here](https://github.com/ddarriba/modeltest/r
 
  * [FigTree](https://github.com/rambaut/figtree)
 
-In order install FigTree, go [here](https://github.com/rambaut/figtree/releases) and download the latest archive (cccccccccc). Then run the following commands under Linux:
+In order install FigTree, go [here](https://github.com/rambaut/figtree/releases) and download the latest archive (FigTree_v1.4.4.tgz). Then run the following commands under Linux:
 
     mv ~/Downloads/FigTree_v1.4.4.tgz . # move to current working directory
     tar -zxvf FigTree_v1.4.4.tgz        # unpack
