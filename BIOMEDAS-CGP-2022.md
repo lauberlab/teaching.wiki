@@ -199,12 +199,12 @@ Note that the **SeaView** package already included executables of programs for s
 
  * [Modeltest-NG](https://github.com/ddarriba/modeltest)
 
-In order install Modeltest-NG, go to [here](https://github.com/ddarriba/modeltest/releases) and download the precompiled binary (executable program) for your operation system (Linux or OS). Then run the following commands under Linux (adjust filename under Mac):
+In order install Modeltest-NG, go [here](https://github.com/ddarriba/modeltest/releases) and download the pre-compiled binary (executable program) for your operating system (Linux or OS). Then run the following commands under Linux (adjust filename under Mac):
 
     mv ~/Downloads/modeltest-ng-0.1.7-static.tar.gz . # move to current working directory
     tar -zxvf modeltest-ng-0.1.7-static.tar.gz        # unpack
-    rm modeltest-ng-0.1.7-static.tar.gz
-    mv modeltest-ng-static modeltest-ng
+    rm modeltest-ng-0.1.7-static.tar.gz               # delete downloaded archive
+    mv modeltest-ng-static modeltest-ng               # rename program
 
 Now you can learn how to run the program using:
 
