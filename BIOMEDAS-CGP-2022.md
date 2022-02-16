@@ -206,10 +206,6 @@ In order install Modeltest-NG, go [here](https://github.com/ddarriba/modeltest/r
     rm modeltest-ng-0.1.7-static.tar.gz               # delete downloaded archive
     mv modeltest-ng-static modeltest-ng               # rename program
 
-Now you can learn how to run the program using:
-
-    ./modeltest-ng --help
-
 
 ## Sequence alignment
 
@@ -264,8 +260,30 @@ Let's extract conserved and informative alignment blocks using the Gblocks tool 
  * Then save the alignment blocks as a new, concatenated alignment by going to **File** and choosing **Save selection**.
  * Name the new alignment file `Flavi_DEAD_2049_Gblocks.fasta`.
 
-Now open a second SeaView Window and load the Gblocks alignment (don't close the first SeaView window). Compare the two alignments by eye.
+Now open a second SeaView Window and load the Gblocks alignment (don't close the first SeaView window). Compare the two alignments by eye. Then save the alignment in another format - the Phylip format - as follows:
 
+ * Go to **File** and choose **Save as...**
+ * At the bottom, select **Phylip (*.phy)** as output format.
+ * Click on **Save** to create a file named `Flavi_DEAD_2049_Gblocks.phy`
+
+We will need this file with the alignment in Phylip format later. But for now, we create a quick phylogenetic tree within SeaView as follows:
+
+ * Go to **Trees** and choose **Distance methods**
+ * Choose **NJ** and click on **Go** to construct a neighbor joining tree that will be shown to you in a pop-up window
+
+Now we repeat the phylogenetic analysis, this time using a maximum likelihood framework, outside of SeaView. First, we will conduct a model selection analysis, that is, we will determine the evolutionary model that fits best to the data (sequence alignment) using the Modeltest-NG program. Complete the following command (use the help to learn about the parameters of the program call):
+
+    ./modeltest-ng --help
+    ./modeltest-ng -i ... -d ...
+
+Execution of the command should take a few seconds. Once the calculations are completed, inspect the results in `Flavi_DEAD_2049_Gblocks.fasta.out`. **Which model fits best to the alignment?** 
+
+Will will now use this model in **PhyML** to reconstruct a phylogenetic tree for our flavivirus alignment. Have a look at the help pf PhyML and complete the program call:
+
+    phyml -h
+    phyml 
+
+Note that we specify a **bootstrap analysis with 100 replicates** via `-b 100`. The calculation may take a few minutes to complete. The reconstructed maximum likelihood phylogeny can then be found in the file `` which stores the tree in [Newick format](https://en.wikipedia.org/wiki/Newick_format).
 
 ***
 
