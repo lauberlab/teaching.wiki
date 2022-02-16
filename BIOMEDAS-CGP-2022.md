@@ -206,6 +206,17 @@ In order install Modeltest-NG, go [here](https://github.com/ddarriba/modeltest/r
     rm modeltest-ng-0.1.7-static.tar.gz               # delete downloaded archive
     mv modeltest-ng-static modeltest-ng               # rename program
 
+ * [FigTree](https://github.com/rambaut/figtree)
+
+In order install FigTree, go [here](https://github.com/rambaut/figtree/releases) and download the latest archive (cccccccccc). Then run the following commands under Linux:
+
+    mv ~/Downloads/FigTree_v1.4.4.tgz . # move to current working directory
+    tar -zxvf FigTree_v1.4.4.tgz        # unpack
+    rm FigTree_v1.4.4.tgz               # delete downloaded archive
+    echo '#!/bin/sh' > figtree                                  # create
+    echo 'java -jar FigTree_v1.4.4/lib/figtree.jar' >> figtree  # linked
+    chmod +x figtree                                            # executable
+
 
 ## Sequence alignment
 
