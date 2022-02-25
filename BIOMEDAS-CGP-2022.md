@@ -311,9 +311,11 @@ Now view the tree using the Figtree tool:
 
 Today, we will conduct a natural selection analysis. We will look at the [CD45 protein](https://www.ncbi.nlm.nih.gov/gene/5788), encoded by the protein tyrosine phosphatase receptor type C (PTPRC) gene, which has previously been shown to positive selection in primates, see for instance [here](https://academic.oup.com/mbe/article/21/8/1504/1060608). In particular, **look at Fig. 3 in the Filip et al. publication**.
 
+
 ## Sequence Data
 
 Download a set of sequences of the extracellular domain of CD45 from different primate species including human [here](https://cloudstore.zih.tu-dresden.de/index.php/s/raBCSd64HZYFL4c). Open the sequences in **SeaView**. You will see, that these are coding nucleotide sequences. You can view the encoded protein sequences by going to **Probs** and selecting **View as proteins** in SeaView.
+
 
 ## Sequence Alignment
 
@@ -323,3 +325,12 @@ You will see that some of the sequences show long stretches of missing sequence 
 
 Now, switch again to protein view and extract conserved blocks using **Gblocks** to remove poorly conserved alignment regions including insertions in one/few sequence(s). Export the alignment selection again in nucleotide form.
 
+
+## Phylogenetic analysis
+
+Assess the sequence diversity in the alignment by constructing a phylogenetic tree at the nucleotide level within SeaView. Do you need to remove some additional sequences from the alignment?
+
+
+## Natural Selection
+
+We will now conduct a natural selection analysis using the [Datamonkey Adaptive Evolution Server](https://www.datamonkey.org/).
