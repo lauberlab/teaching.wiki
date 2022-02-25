@@ -307,7 +307,7 @@ Now view the tree using the Figtree tool:
 ***
 
 
-# **DAY 3 - ...**
+# **DAY 3 - Natural Selection**
 
 Today, we will conduct a natural selection analysis. We will look at the [CD45 protein](https://www.ncbi.nlm.nih.gov/gene/5788), encoded by the protein tyrosine phosphatase receptor type C (PTPRC) gene, which has previously been shown to positive selection in primates, see for instance [here](https://academic.oup.com/mbe/article/21/8/1504/1060608). In particular, **look at Fig. 3 in the Filip et al. publication**.
 
@@ -333,4 +333,12 @@ Assess the sequence diversity in the alignment by constructing a phylogenetic tr
 
 ## Natural Selection
 
-We will now conduct a natural selection analysis using the [Datamonkey Adaptive Evolution Server](https://www.datamonkey.org/).
+We will now conduct a natural selection analysis using the [Datamonkey Adaptive Evolution Server](https://www.datamonkey.org/). 
+
+### Site-specific analysis
+
+We will first look for selection across **Sites**. We want to test for **Pervasive** selection in a **Large** data set using a **Bayesian** approach. This should bring you to the **FUBAR** method. Fun the FUBAR method by uploading your alignment file; don't forget to provide an E-mail address to receive a notification after the job has completed.
+
+After job completion, browse the results at the Datamonkey website. Order the result table in decreasing order of probability of a site to be under **positive selection**. Compare the top ranking site with the results in (Fig.3 of Filip et al.](https://academic.oup.com/mbe/article/21/8/1504/1060608) 
+
+### Branch-specific analysis
