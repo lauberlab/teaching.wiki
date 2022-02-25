@@ -313,7 +313,7 @@ Today, we will conduct a natural selection analysis. We will look at the [CD45 p
 
 ## Sequence Data
 
-Download a set of sequences of the extracellular domain of CD45 from different primate species including human (here)[https://cloudstore.zih.tu-dresden.de/index.php/s/raBCSd64HZYFL4c]. Open the sequences in **SeaView**. You will see, that these are coding nucleotide sequences. You can view the encoded protein sequences by going to **Probs** and selecting **View as proteins** in SeaView.
+Download a set of sequences of the extracellular domain of CD45 from different primate species including human [here](https://cloudstore.zih.tu-dresden.de/index.php/s/raBCSd64HZYFL4c). Open the sequences in **SeaView**. You will see, that these are coding nucleotide sequences. You can view the encoded protein sequences by going to **Probs** and selecting **View as proteins** in SeaView.
 
 ## Sequence Alignment
 
