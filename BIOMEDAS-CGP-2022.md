@@ -308,3 +308,18 @@ Now view the tree using the Figtree tool:
 
 
 # **DAY 3 - ...**
+
+Today, we will conduct a natural selection analysis. We will look at the [CD45 protein](https://www.ncbi.nlm.nih.gov/gene/5788), encoded by the protein tyrosine phosphatase receptor type C (PTPRC) gene, which has previously been shown to positive selection in primates, see for instance [here](https://academic.oup.com/mbe/article/21/8/1504/1060608). In particular, **look at Fig. 3 in the Filip et al. publication**.
+
+## Sequence Data
+
+Download a set of sequences of the extracellular domain of CD45 from different primate species including human (here)[https://cloudstore.zih.tu-dresden.de/index.php/s/raBCSd64HZYFL4c]. Open the sequences in **SeaView**. You will see, that these are coding nucleotide sequences. You can view the encoded protein sequences by going to **Probs** and selecting **View as proteins** in SeaView.
+
+## Sequence Alignment
+
+Now compute a multiple alignment of the CD45 sequences at the protein level. Note, that you can switch back and forth between the nucleotide and protein views.
+
+You will see that . Now, select all sequences and then de-select the ones with long stretches of missing sequence. Export the alignment selection to save it to a new file in Fasta format. Then open the new alignment again using SeaView.
+
+Now, extract conserved blocks using **Gblocks** within SeaView
+
