@@ -321,5 +321,5 @@ Now compute a multiple alignment of the CD45 sequences at the protein level. Not
 
 You will see that some of the sequences show long stretches of missing sequence (gaps), corresponding to alternative splice variants. For the natural selection analysis we are only interested in the longest splice form. Now, select all sequences and then de-select the ones with long stretches of missing sequence. Export the alignment selection to save it to a new file in Fasta format. Importantly, we want to export coding nucleotide alignment so you have to switch back from protein to nucleotide view before doing the export. Then open the new alignment again using SeaView.
 
-Now, extract conserved blocks using **Gblocks** within SeaView to remove poorly conserved alignment regions including insertions in one/few sequence(s).
+Now, switch again to protein view and extract conserved blocks using **Gblocks** to remove poorly conserved alignment regions including insertions in one/few sequence(s). Export the alignment selection again in nucleotide form.
 
