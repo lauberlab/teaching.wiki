@@ -339,6 +339,6 @@ We will now conduct a natural selection analysis using the [Datamonkey Adaptive 
 
 We will first look for selection across **Sites**. We want to test for **Pervasive** selection in a **Large** data set using a **Bayesian** approach. This should bring you to the **FUBAR** method. Fun the FUBAR method by uploading your alignment file; don't forget to provide an E-mail address to receive a notification after the job has completed.
 
-After job completion, browse the results at the Datamonkey website. Order the result table in decreasing order of probability of a site to be under **positive selection**. Compare the top ranking site with the results in (Fig.3 of Filip et al.](https://academic.oup.com/mbe/article/21/8/1504/1060608) 
+After job completion, browse the results at the Datamonkey website. Order the result table in decreasing order of probability of a site to be under **positive selection**. Compare the top ranking site with the results in [Fig.3 of Filip et al.](https://academic.oup.com/mbe/article/21/8/1504/1060608) 
 
 ### Branch-specific analysis
