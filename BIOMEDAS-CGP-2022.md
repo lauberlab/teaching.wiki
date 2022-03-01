@@ -328,7 +328,7 @@ Now, switch again to protein view and extract conserved blocks using **Gblocks**
 
 ## Phylogenetic analysis
 
-Assess the sequence diversity in the alignment by constructing a phylogenetic tree at the nucleotide level within SeaView. Do you need to remove some additional sequences from the alignment? A **hint**: Zero lengths of branches leading to tips in the tree indicate that two sequences are identical. Such redundant information should be removed prior to the subsequent analyses.
+Assess the sequence diversity in the alignment by constructing a phylogenetic tree at the nucleotide level within SeaView. Do you need to remove some additional sequences from the alignment? A **hint**: Zero lengths of branches leading to tips in the tree indicate that two or more sequences are identical. Such redundant information should be removed prior to the subsequent analyses.
 
 
 ## Natural Selection
